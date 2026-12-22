@@ -190,6 +190,7 @@ function footer() {
       h('a', { href: '/legal/privacy/' }, F.L('Privacy Policy', 'Gizlilik Politikası')),
       h('a', { href: '/legal/terms/' }, F.L('Terms of Service', 'Kullanım Şartları')),
       h('a', { href: 'mailto:hello@argun.dev' }, 'hello@argun.dev'),
+      h('a', { href: 'https://arena.argun.dev', rel: 'noopener' }, 'Argun Arena ↗'),
       h('a', { href: 'https://argun.dev', rel: 'noopener' }, 'argun.dev ↗')),
     h('div.cp', '© ' + new Date().getFullYear() + ' Argun · ' + F.L('The Argun name and character belong to argun.dev. All rights reserved.', 'Argun adı ve karakteri argun.dev\'e aittir. Tüm hakları saklıdır.'))));
 }
