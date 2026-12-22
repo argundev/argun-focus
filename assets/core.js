@@ -165,7 +165,7 @@ const brand = () => F.h('a.brand', { href: '/', 'aria-label': 'Argun Focus' }, F
 
 function header() {
   const h = F.h;
-  const langBtn = h('button.pill', { type: 'button', title: F.L('Türkçe', 'English'), 'aria-label': 'Language', onclick: () => { ls.set('lang', F.lang === 'tr' ? 'en' : 'tr'); location.reload(); } },
+  const langBtn = h('button.pill', { type: 'button', title: F.L('Türkçe', 'English'), 'aria-label': 'Language', onclick: () => { const n = F.lang === 'tr' ? 'en' : 'tr'; window.DIL ? DIL.set(n) : ls.set('lang', n); location.reload(); } },
     h('b' + (F.lang === 'en' ? '.on' : ''), 'EN'), h('b' + (F.lang === 'tr' ? '.on' : ''), 'TR'));
   const themeBtn = h('button.pill', { type: 'button', 'aria-label': F.L('Toggle theme', 'Temayı değiştir'), html: F.theme === 'dark' ? ICON.sun : ICON.moon });
   themeBtn.onclick = () => {
@@ -190,8 +190,10 @@ function footer() {
       h('a', { href: '/legal/privacy/' }, F.L('Privacy Policy', 'Gizlilik Politikası')),
       h('a', { href: '/legal/terms/' }, F.L('Terms of Service', 'Kullanım Şartları')),
       h('a', { href: 'mailto:hello@argun.dev' }, 'hello@argun.dev'),
+      h('a', { href: 'https://decoded.argun.dev/', rel: 'noopener' }, 'Decoded ↗'),
       h('a', { href: 'https://arena.argun.dev', rel: 'noopener' }, 'Argun Arena ↗'),
       h('a', { href: 'https://argun.dev', rel: 'noopener' }, 'argun.dev ↗')),
+    h('div', { 'data-social': '' }),
     h('div.cp', '© ' + new Date().getFullYear() + ' Argun · ' + F.L('The Argun name and character belong to argun.dev. All rights reserved.', 'Argun adı ve karakteri argun.dev\'e aittir. Tüm hakları saklıdır.'))));
 }
 F.entry = slug => {

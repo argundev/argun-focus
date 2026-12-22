@@ -9,9 +9,13 @@ const head = (title, desc, path) => `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script src="/assets/dil.js?v=${V}" data-key="lang"></script>
 <title>${title}</title>
 <meta name="description" content="${desc}">
 <link rel="canonical" href="${SITE}${path}">
+<link rel="alternate" hreflang="en" href="${SITE}${path}">
+<link rel="alternate" hreflang="tr" href="${SITE}${path}?lang=tr">
+<link rel="alternate" hreflang="x-default" href="${SITE}${path}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:url" content="${SITE}${path}">
