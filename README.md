@@ -1,8 +1,14 @@
 <div align="center">
 
+**English** · [Türkçe](README.tr.md)
+
+</div>
+
+<div align="center">
+
 # Argun Focus
 
-**Tarayıcıda 100 ücretsiz odak aracı: zamanla, sakinleş, planla, zihnini çalıştır.**
+**100 free focus tools in your browser: time it, calm down, plan, train your mind.**
 
 [focus.argun.dev](https://focus.argun.dev) · [argun.dev](https://argun.dev)
 
@@ -10,52 +16,52 @@
 
 ---
 
-## Bölümler
+## Sections
 
-| Bölüm | Araç | Örnekler |
+| Section | Count | Examples |
 |---|---:|---|
-| Zaman | 17 | Pomodoro, derin çalışma, akış sayacı, kum saati |
-| Sakinlik | 17 | Nefes, mum bakışı, odak gürültüsü, bırak gitsin |
-| Plan | 18 | Tek şey, Eisenhower matrisi, kurbağayı ye, zihin boşaltma |
-| Antrenman | 19 | Schulte tablosu, Stroop testi, tepki süresi, N-geri |
-| Kelime | 11 | Zen yazıcı, hızlı okuyucu, günlük soruları |
-| Takip | 11 | Dikkat sayacı, sekme bekçisi, odak serisi |
-| Oyun | 7 | Fidget çarkı, kaleydoskop, Newton beşiği |
+| Time | 17 | Pomodoro, deep work, flow timer, hourglass |
+| Calm | 17 | Breathing, candle gazing, focus noise, let it go |
+| Plan | 18 | One thing, Eisenhower matrix, eat the frog, brain dump |
+| Train | 19 | Schulte table, Stroop test, reaction time, N-back |
+| Words | 11 | Zen writer, speed reader, journal prompts |
+| Track | 11 | Distraction counter, tab guard, focus streak |
+| Play | 7 | Fidget spinner, kaleidoscope, Newton's cradle |
 
-## Öne çıkanlar
+## Highlights
 
-- **Sade ve sessiz:** Reklamsız, dikkat dağıtmayan arayüz.
-- **Gizlilik önce:** Her şey tarayıcıda çalışır; verilerin cihazında kalır.
-- **İki dil:** Türkçe ve İngilizce.
-- **Mobil uyumlu:** Telefonda da aynı rahatlıkla kullanılır.
+- **Simple and quiet:** No ads and nothing to distract you.
+- **Privacy first:** Everything runs in your browser, and your data stays on your device.
+- **Two languages:** English and Turkish.
+- **Works on phones:** Just as comfortable on a small screen.
 
-## Proje yapısı
+## Project structure
 
 ```
-index.html          Ana sayfa
-<araç>/index.html   Her araç kendi klasöründe
-assets/             Ortak stil, yardımcılar ve araç kataloğu (catalog.js)
-legal/              Gizlilik ve kullanım koşulları
-build.mjs           Katalogdan araç sayfalarını ve site haritasını üretir
+index.html          Home page
+<tool>/index.html   Each tool has its own folder
+assets/             Shared styles, helpers and the tool catalog (catalog.js)
+legal/              Privacy policy and terms of use
+build.mjs           Builds the tool pages and sitemap from the catalog
 ```
 
-## Yerelde çalıştırma
+## Run it locally
 
 ```bash
-node build.mjs            # araç sayfalarını üret
+node build.mjs            # build the tool pages
 python3 -m http.server 8080
 ```
 
-## Yayın
+## Deployment
 
-Dockerfile ile `nginx` üzerinde statik olarak yayınlanır.
+Served as a static site on `nginx`, using the included Dockerfile.
 
 ---
 
 <div align="center">
 
-Argun tarafından yapıldı · [argun.dev](https://argun.dev)
+Made by Argun · [argun.dev](https://argun.dev)
 
-© Argun. Tüm hakları saklıdır.
+© Argun. All rights reserved.
 
 </div>
